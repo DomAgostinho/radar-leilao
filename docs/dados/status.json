@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-11-28T20:44:06.527087-03:00",
+ "atualizado": "2026-11-29T04:35:38.057939-03:00",
  "fontes": {
   "favareto": {
    "nome": "Favareto Leilões",
    "ok": false,
    "qtd": 0,
    "erro": "Bloqueado: site bloqueou o robô (HTTP 403, cloudflare)",
-   "em": "2026-11-28T20:44:06.527087-03:00",
+   "em": "2026-11-29T04:35:38.057939-03:00",
    "ultimo_ok": "2026-11-23T11:44:40.499299-03:00"
   },
   "kuss": {
    "nome": "Claudio Kuss Leilões",
    "ok": true,
    "qtd": 463,
-   "em": "2026-11-28T20:44:06.527087-03:00"
+   "em": "2026-11-29T04:35:38.057939-03:00"
   },
   "copart": {
    "nome": "Copart",
    "ok": true,
    "qtd": 1196,
-   "em": "2026-11-28T20:44:06.527087-03:00"
+   "em": "2026-11-29T04:35:38.057939-03:00"
   },
   "superbid": {
    "nome": "Superbid (Kron, Sold, Monzon e outros)",
    "ok": true,
    "qtd": 2141,
-   "em": "2026-11-28T20:44:06.527087-03:00"
+   "em": "2026-11-29T04:35:38.057939-03:00"
   },
   "palacio": {
    "nome": "Palácio dos Leilões",
    "ok": false,
    "qtd": 0,
    "erro": "Bloqueado: site bloqueou o robô (HTTP 403, gocache)",
-   "em": "2026-11-28T20:44:06.527087-03:00",
+   "em": "2026-11-29T04:35:38.057939-03:00",
    "ultimo_ok": "2026-11-23T11:44:40.499299-03:00"
   }
  }
